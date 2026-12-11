@@ -4,7 +4,7 @@ function App() {
   const [message, setMessage] = useState('Chargement...');
 
   useEffect(() => {
-    fetch('http://localhost:4000/api/hello')
+    fetch('https://sarakarraz.vercel.app/api/hello')
       .then((res) => res.json())
       .then((data) => setMessage(data.message))
       .catch(() => setMessage('Erreur : le back ne répond pas'));
