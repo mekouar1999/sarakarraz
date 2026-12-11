@@ -1,8 +1,16 @@
+import { useEffect, useState } from 'react';
 
 function App() {
-  return (
-  <h1>Hello WIame</h1>
-  );
+  const [message, setMessage] = useState('Chargement...');
+
+  useEffect(() => {
+    fetch('http://localhost:4000/api/hello')
+      .then((res) => res.json())
+      .then((data) => setMessage(data.message))
+      .catch(() => setMessage('Erreur : le back ne répond pas'));
+  }, []);
+
+  return <h1>{message}</h1>;
 }
 
 export default App;
