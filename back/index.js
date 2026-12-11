@@ -9,13 +9,6 @@ app.get('/', (req, res) => {
     res.send('Hello World');
 });
 
-app.get('/contact', (req, res) => {
-    res.send('Hello contact');
-})
-
-app.get('/api/events', (req, res) => {
-    res.json({ message: 'Hello contact' + "bonjour sara voici eks donnes elle est en 3emmea neneeznfjzkefzejkfhzejkfhzejkfhzeu"});
-})
 const port = 4000;
 
 app.listen(port, () => {
