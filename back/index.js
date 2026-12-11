@@ -12,6 +12,10 @@ app.get('/', (req, res) => {
 app.get('/contact', (req, res) => {
     res.send('Hello contact');
 })
+
+app.get('/contactdesara', (req, res) => {
+    res.json({ message: 'Hello contact' + req.query.name});
+})
 const port = 4000;
 
 app.listen(port, () => {
