@@ -13,7 +13,7 @@ app.get('/contact', (req, res) => {
     res.send('Hello contact');
 })
 
-app.get('/contactdesara', (req, res) => {
+app.get('/api/events', (req, res) => {
     res.json({ message: 'Hello contact' + "bonjour sara voici eks donnes elle est en 3emmea neneeznfjzkefzejkfhzejkfhzejkfhzeu"});
 })
 const port = 4000;
